@@ -59,8 +59,6 @@ That curiosity led me to Node.js and backend development, where I discovered how
 
 Since then, I've explored different languages, frameworks, and technologies, gradually expanding my knowledge of software engineering.
 
-Today, I'm particularly interested in **Java, Spring Boot, Node.js, NestJS, software architecture, and backend engineering**.
-
 
 ## 🤝 Let's Connect
 
@@ -76,5 +74,5 @@ I'm always open to connecting with fellow developers, discussing interesting ide
 </p>
 
 <p align="center">
-  <i>"Stay curious. Keep building. Never stop learning."</i>
+  <i>"let's turn coffee into code :)"</i>
 </p>
