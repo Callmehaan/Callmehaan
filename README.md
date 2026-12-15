@@ -80,13 +80,15 @@ I always wanted to be a programmer, but my real journey began in college with C+
 
 ## Featured Projects
 
-<!-- Pin your best repos on your profile, or add cards like this:
+<!-- Pin your best repos on your profile, or add cards like this: -->
 
 <a href="https://github.com/Callmehaan/java-spring-boot-ecommerce-backend">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Callmehaan&repo=java-spring-boot-ecommerce-backend&theme=tokyonight&hide_border=true" alt="Repo card" />
 </a>
+<a href="https://github.com/Callmehaan/nodejs-express-blog-project">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Callmehaan&repo=nodejs-express-blog-project&theme=tokyonight&hide_border=true" alt="Repo card" />
+</a>
 
--->
 <br/><br/>
 
 <i>"let's turn coffee into code :)"</i>
