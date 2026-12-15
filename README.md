@@ -9,8 +9,8 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Callmehaan&label=Profile+views&color=6366f1&style=flat-square" alt="Profile views" />
-<a href="https://www.linkedin.com/in/mahan-fadaei"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mahanfadaee1382@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/mahan-fadaei" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mahanfadaee1382@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
